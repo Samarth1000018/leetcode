@@ -9,10 +9,8 @@ class Solution {
             }else if(price - minPrice > maxPrice){
                 maxPrice = price - minPrice;
             }
-
         }  
         return maxPrice;
-
     }
 }
 
